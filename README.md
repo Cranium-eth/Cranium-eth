@@ -16,4 +16,4 @@ My capstone project: a system that detects intrusions on farmland and alerts far
 Python · FreeCAD · Git · Cursor · Windsurf · GitHub Copilot
 
 ### 📫 Connect
-📍 Lagos, Nigeria (UTC+1) · [LinkedIn](https://www.linkedin.com/in/david-elijah)
+📍 Lagos, Nigeria (UTC+1) · [LinkedIn](https://www.linkedin.com/in/michael-elijah-96636523a)
